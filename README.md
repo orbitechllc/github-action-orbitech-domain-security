@@ -1,6 +1,16 @@
 # Orbitech Domain Security Scanner
 
-Passively check a public domain's security. This action examines email authentication (**SPF**, **DKIM**, and **DMARC**), **DNSSEC**, **TLS** certificates and transport security, and **HTTP security headers**. It returns a score from 0 to 100, a grade, and recommended fixes. DKIM checks cover a set of common selectors and may not find custom ones.
+DomainPosture is a passive **domain security scanner** you can run on demand or on a schedule in GitHub Actions. It checks a public domain for **SPF, DKIM and DMARC** email authentication records, then looks at DNSSEC, TLS certificates, HSTS and other HTTP security headers. The resulting domain posture assessment gives you a score from 0 to 100, a grade and recommended fixes. DKIM checks cover a set of common selectors and may not find custom ones.
+
+**Free trial:** Each GitHub owner (user or organization) gets **25 free checks as a lifetime total**, shared across both Orbitech Actions. No card or signup required. These free checks do not cover Supplier Check.
+
+**Upgrade this action:** Buy one-time prepaid credits: [1,000 credits for $29](https://api.orbitechllc.com/buy/domain-posture/starter?src=gh-domain), [5,000 for $99](https://api.orbitechllc.com/buy/domain-posture/pro?src=gh-domain), or [20,000 for $299](https://api.orbitechllc.com/buy/domain-posture/scale?src=gh-domain).
+
+**Separate product:** [Supplier Check](https://api.orbitechllc.com/supplier-check) combines sanctions screening, business verification and domain security (when a domain is provided) in one API call. Monthly plans: [1,000 checks for $49/month](https://api.orbitechllc.com/buy/supplier-check/monthly-1000?src=gh-domain) or [4,000 checks for $149/month](https://api.orbitechllc.com/buy/supplier-check/monthly-4000?src=gh-domain).
+
+See all APIs and documentation at [https://api.orbitechllc.com](https://api.orbitechllc.com).
+
+Related action: [Orbitech SBOM Vulnerability and License Check](https://github.com/marketplace/actions/orbitech-sbom-vulnerability-and-license-check).
 
 ## Quick start with the free trial
 
@@ -46,7 +56,7 @@ During the free trial, the action also sends GitHub's OIDC identity token to Orb
 
 *Sample data, generated in the tool's actual workflow summary format for illustration. This is not a customer report.*
 
-## Results and code review
+## Domain security results and code review
 
 Every run adds a readable report to the workflow run's **Summary** page. Completed checks also create GitHub annotations and a **SARIF 2.1.0** file, available through the `sarif-path` output. SARIF includes the domain issues and their recommended fixes.
 
@@ -178,6 +188,7 @@ Results are informational software outputs. They are not legal, security-certifi
 ## Links
 
 - [API documentation and pricing](https://api.orbitechllc.com)
+- [Orbitech SBOM Vulnerability and License Check on GitHub Marketplace](https://github.com/marketplace/actions/orbitech-sbom-vulnerability-and-license-check)
 - [Privacy policy](https://api.orbitechllc.com/privacy)
 - [Terms of service](https://api.orbitechllc.com/terms)
 
