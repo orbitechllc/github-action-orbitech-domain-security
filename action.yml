@@ -1,5 +1,5 @@
 name: "Orbitech Domain Security Scanner"
-description: "Passive domain security scanner for domain posture assessment: SPF, DKIM, DMARC, DNSSEC, TLS and HTTP security headers."
+description: "Passive domain security scanner for domain posture: SPF, DKIM, DMARC email security, DNSSEC, TLS, HSTS and security headers."
 author: "Orbitech LLC"
 branding:
   icon: "globe"
